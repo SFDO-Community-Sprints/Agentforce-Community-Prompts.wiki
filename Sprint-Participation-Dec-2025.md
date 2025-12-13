@@ -9,8 +9,8 @@ Add details here \- what you did, links to docs if there are any, etc.
 * Created a Prospect Research Agent that looks online to find new funders based on geographic area and philanthropic interests
 
 ## **Agent Proof of Concepts**
-* Donor Intelligence Agent
-* Prospect Web Search Agent
+* [[Donor Intelligence Agent]]
+* [[Prospect Web Search Agent]]
 
 ## **Challenges**
 
