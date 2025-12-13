@@ -8,6 +8,10 @@ Add details here \- what you did, links to docs if there are any, etc.
 * Worked on creating a Prospect Research Agent that finds lapsed donors and prioritized them based on RFM scores  
 * Created a Prospect Research Agent that looks online to find new funders based on geographic area and philanthropic interests
 
+## **Agent Proof of Concepts**
+* Donor Intelligence Agent
+* Prospect Web Search Agent
+
 ## **Challenges**
 
 We started with an Orgfarm org that did not have the Prospect Research Agent available, unbeknownst to us. We later learned that a new Trial org had this agent available.
