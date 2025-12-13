@@ -4,7 +4,7 @@
 
 Add details here \- what you did, links to docs if there are any, etc.
 
-* Started creating a document that lists sample user prompts and steps to set up a Donor Prospect Agent  
+* Started creating a [[Sample Prompts Library]] document that lists sample user prompts and steps to set up a Donor Prospect Agent  
 * Worked on creating a Prospect Research Agent that finds lapsed donors and prioritized them based on RFM scores  
 * Created a Prospect Research Agent that looks online to find new funders based on geographic area and philanthropic interests
 
